@@ -1,0 +1,33 @@
+{
+  "id": "wiremock",
+  "recipe": "wiremock-v1",
+  "version": "3.13.2.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-wiremock#readme",
+  "official": "https://wiremock.org/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "WireMock",
+      "auth": "WireMock contributors",
+      "descript": "Stub HTTP services with configurable routes, statuses and responses for development and tests.",
+      "important": "HTTP service on NAS loopback port 19230. Back up the Docker volume to retain saved mappings.",
+      "release_note": "First TOS release with local HTTP stubbing and saved mappings."
+    },
+    "zh-cn": {
+      "name": "WireMock",
+      "auth": "WireMock 贡献者",
+      "descript": "配置路由、状态码及响应内容，模拟开发和测试使用的 HTTP 服务。",
+      "important": "HTTP 服务绑定 NAS 本机回环端口 19230。请备份 Docker 卷以保留已保存的存根。",
+      "release_note": "首次发布 TOS 版本，支持本地 HTTP 模拟及持久化存根。"
+    },
+    "zh-hk": {
+      "name": "WireMock",
+      "auth": "WireMock 貢獻者",
+      "descript": "設定路由、狀態碼與回應內容，模擬開發和測試所需的 HTTP 服務。",
+      "important": "HTTP 服務綁定 NAS 本機迴環連接埠 19230。請備份 Docker 卷以保留已儲存的存根。",
+      "release_note": "首次發佈 TOS 版本，支援本機 HTTP 模擬及持久化存根。"
+    }
+  }
+}
